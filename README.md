@@ -16,7 +16,7 @@ Welcome to ARK Electronics! Below are the links to various ARK Electronics resou
 
 - **Twitter (X):**  
   Stay up to date with real-time updates, product releases, and more on Twitter.  
-  [Follow us on Twitter](https://x.com/ark_electr0nics)
+  [Follow us on Twitter](https://x.com/ARKElectronics)
 
 - **YouTube:**  
   Check out our tutorials, project showcases, and product demos on our YouTube channel.  
